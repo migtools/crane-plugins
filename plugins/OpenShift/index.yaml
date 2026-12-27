@@ -255,7 +255,7 @@ versions:
     os: windows
     uri: https://github.com/migtools/crane-plugin-openshift/releases/download/v0.11.1/amd64-windows-openshiftplugin-v0.11.1.exe
   description: This plugin generates transformations related to OpenShift cluster
-    specifics. Requires Crane v0.11 or newer.
+    specifics. Requires Crane v0.11.1 or newer.
   name: OpenShiftPlugin
   optionalFields:
   - example: 'true'
